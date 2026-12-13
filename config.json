@@ -1,0 +1,14 @@
+{
+  "bbox": {
+    "west": 5.5,
+    "east": 15.5,
+    "south": 47,
+    "north": 55.2
+  },
+  "grid": {
+    "nx": 24,
+    "ny": 18
+  },
+  "timezone": "Europe/Berlin",
+  "forecast_days": 3
+}
