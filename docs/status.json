@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T22:15:24.478601+01:00",
+  "generated": "2026-12-17T18:58:46.300820+01:00",
   "forecast": "maps/forecast.png",
   "verification": "maps/verification-proxy.png",
   "note": "Die Rückblickkarte nutzt historische Open-Meteo-Daten als Reanalyse-Proxy, keine Stationsmessungen und keine echte Modellverifikation."
